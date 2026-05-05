@@ -4,7 +4,7 @@
 # Como rodar:
 #   pip install flask joblib scikit-learn numpy
 #   python app.py
-#   Acesse: http://localhost:5032
+#   Acesse: http://localhost:8080
 
 import os
 import random
@@ -85,6 +85,6 @@ def api_maquina():
 if __name__ == '__main__':
     print("\n" + "─"*50)
     print("  Tic Tac Toe — IA com MLP")
-    print("  http://localhost:5032")
+    print("  http://localhost:8080")
     print("─"*50 + "\n")
-    app.run(debug=True, port=5032)
+    app.run(debug=True, port=8080)
